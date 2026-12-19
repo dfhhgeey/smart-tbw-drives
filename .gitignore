@@ -1,0 +1,16 @@
+# Build output
+/target/
+**/*.rs.bk
+
+# Local user config (may contain personal drive serial numbers)
+config.json
+
+# Logs and temporary files
+*.log
+*.tmp
+live_out.txt
+live_err.txt
+bat_out.txt
+bat_err.txt
+test_out.txt
+test_err.txt

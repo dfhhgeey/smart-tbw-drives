@@ -1,0 +1,35 @@
+{
+  "language": null,
+  "refresh_interval_secs": 300,
+  "smartctl_path": null,
+  "scale_tb_per_tb": 1.0,
+  "auto_drive_letters": ["X", "Y", "Z", "W", "V", "U", "T", "S"],
+  "percent_source": "auto",
+  "only_configured_drives": false,
+  "drives": [
+    {
+      "drive_letter": "C",
+      "virtual_letter": "X",
+      "label_name": "C:",
+      "rated_tbw_tb": 600.0,
+      "smartctl_device": null,
+      "smartctl_type": null,
+      "written_unit_bytes": null,
+      "enabled": true
+    },
+    {
+      "drive_letter": "D",
+      "virtual_letter": "Y",
+      "rated_tbw_tb": 300.0,
+      "written_unit_bytes": null,
+      "enabled": true
+    },
+    {
+      "drive_letter": "E",
+      "virtual_letter": "Z",
+      "rated_tbw_tb": null,
+      "smartctl_type": "sat",
+      "enabled": false
+    }
+  ]
+}
